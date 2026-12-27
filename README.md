@@ -1,6 +1,6 @@
 # DreadHeadHippy's Mods
 
-Free game mods. Pick one, download it, go play.
+Free game mods. Pick one, download it, go play. Pictures and details: [dreadheadhippy.space/mods](https://dreadheadhippy.space/mods)
 
 ## Sledders
 
