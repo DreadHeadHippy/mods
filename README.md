@@ -6,13 +6,13 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 
 | Mod | What it is | Download |
 |---|---|---|
-| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.46.2/Snow-Bike-450-1.46.2.zip) (53 MB) |
-| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.5.2/HAMAYA-ZY250-0.5.2.zip) (34 MB) |
-| **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.4.2/NOR-RUS-0.4.2.zip) (18 MB) |
-| **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.17.0/E-Snowboard-0.17.0.zip) (16 MB) |
-| **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.5.2/HAMAYA-Four-Max-0.5.2.zip) (22 MB) |
-| **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.2.1/HAMAYA-Hazer-0.2.1.zip) (16 MB) |
-| **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.3.0/HAMAYA-Scoot-0.3.0.zip) (18 MB) |
+| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.48.0/Snow-Bike-450-1.48.0.zip) (54 MB) |
+| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.7.0/HAMAYA-ZY250-0.7.0.zip) (36 MB) |
+| **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.5.1/NOR-RUS-0.5.1.zip) (20 MB) |
+| **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.18.0/E-Snowboard-0.18.0.zip) (16 MB) |
+| **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.6.0/HAMAYA-Four-Max-0.6.0.zip) (24 MB) |
+| **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.3.0/HAMAYA-Hazer-0.3.0.zip) (17 MB) |
+| **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.4.0/HAMAYA-Scoot-0.4.0.zip) (20 MB) |
 | **Bigfoot and Yeti** | Turns your rider into Bigfoot or the Yeti, on any sled | [Download](https://github.com/DreadHeadHippy/mods/releases/download/bigfoot-and-yeti-0.4.1/Bigfoot-and-Yeti-0.4.1.zip) (38 MB) |
 | **Animated Graphics** | Moving skins that follow your engine | [Download](https://github.com/DreadHeadHippy/mods/releases/download/animated-graphics-0.8.0/Animated-Graphics-0.8.0.zip) (76 MB) |
 
@@ -21,7 +21,7 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 1. **Get MelonLoader (one time only).** Download the [installer](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.exe) from [its official page](https://github.com/LavaGang/MelonLoader), open it, pick Sledders and press Install. Start the game once, then close it.
 2. **Put the mod in the game.** Open the zip and drag the `.dll` into the game's `Mods` folder. To find it: in Steam, right-click Sledders, then Manage, then Browse local files.
    For **Animated Graphics**, drag both folders from the zip into the game's main folder instead.
-3. **Start the game.** Sleds, bikes and the board are in the garage. Bigfoot and Yeti is under RIDER in the main menu. Animated Graphics opens with F6.
+3. **Start the game.** Sleds, bikes and the board are in the garage. Bigfoot and Yeti is under RIDER in the main menu. To put your own picture on a sled, bike or board, press ADD YOUR DESIGN in the main menu. Animated Graphics opens with F6.
 
 To remove a mod, close the game and delete its `.dll` from the `Mods` folder.
 
