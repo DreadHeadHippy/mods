@@ -6,8 +6,8 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 
 | Mod | What it is | Download |
 |---|---|---|
-| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.48.0/Snow-Bike-450-1.48.0.zip) (54 MB) |
-| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.7.0/HAMAYA-ZY250-0.7.0.zip) (36 MB) |
+| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.49.0/Snow-Bike-450-1.49.0.zip) (54 MB) |
+| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.8.0/HAMAYA-ZY250-0.8.0.zip) (36 MB) |
 | **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.5.1/NOR-RUS-0.5.1.zip) (20 MB) |
 | **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.18.0/E-Snowboard-0.18.0.zip) (16 MB) |
 | **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.6.0/HAMAYA-Four-Max-0.6.0.zip) (24 MB) |
