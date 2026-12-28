@@ -9,7 +9,7 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 | **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.53.0/Snow-Bike-450-1.53.0.zip) (55 MB) |
 | **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.12.0/HAMAYA-ZY250-0.12.0.zip) (36 MB) |
 | **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.6.0/NOR-RUS-0.6.0.zip) (20 MB) |
-| **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.19.0/E-Snowboard-0.19.0.zip) (16 MB) |
+| **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.20.0/E-Snowboard-0.20.0.zip) (17 MB) |
 | **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.6.0/HAMAYA-Four-Max-0.6.0.zip) (24 MB) |
 | **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.0/HAMAYA-Hazer-0.4.0.zip) (17 MB) |
 | **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.5.0/HAMAYA-Scoot-0.5.0.zip) (20 MB) |
