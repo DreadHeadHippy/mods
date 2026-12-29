@@ -24,6 +24,12 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
    For **Animated Graphics**, drag both folders from the zip into the game's main folder instead.
 3. **Start the game.** Sleds, bikes and the board are in the garage. Bigfoot and Yeti is the CREATURE tab, at the end of Edit Rider. To put your own picture on a sled, bike or board, press ADD YOUR DESIGN in the main menu. Animated Graphics opens with F6.
 
+### Make your own wrap
+
+Download the template for your ride, paint over the grey parts and save it as a PNG or JPG. Then press ADD YOUR DESIGN in the main menu, ADD A PICTURE, and pick it. Can't draw? MAKE ONE WITH AI in the same menu copies a request you can paste into any AI.
+
+[Snow Bike 450](templates/snow-bike-450.png) · [HAMAYA ZY250](templates/hamaya-zy250.png) · [NOR-RUS](templates/nor-rus.png) · [E-Snowboard](templates/e-snowboard.png) · [HAMAYA Four-Max](templates/hamaya-four-max.png) · [HAMAYA Hazer](templates/hamaya-hazer.png) · [HAMAYA Scoot](templates/hamaya-scoot.png)
+
 **Updates:** when a newer version is out, the main menu shows UPDATE AVAILABLE. Press it, download the new one and let it replace the old file.
 
 To remove a mod, close the game and delete its `.dll` from the `Mods` folder.
