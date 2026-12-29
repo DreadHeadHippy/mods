@@ -10,7 +10,7 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 | **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.12.0/HAMAYA-ZY250-0.12.0.zip) (36 MB) |
 | **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.6.0/NOR-RUS-0.6.0.zip) (20 MB) |
 | **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.20.0/E-Snowboard-0.20.0.zip) (17 MB) |
-| **HAMAYA Peak-Max** | A deep-snow mountain sled with a long track | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-peak-max-0.7.0/HAMAYA-Peak-Max-0.7.0.zip) (27 MB) |
+| **HAMAYA Peak-Max** | A deep-snow mountain sled with a long track | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-peak-max-0.8.0/HAMAYA-Peak-Max-0.8.0.zip) (29 MB) |
 | **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.6.0/HAMAYA-Four-Max-0.6.0.zip) (24 MB) |
 | **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.0/HAMAYA-Hazer-0.4.0.zip) (17 MB) |
 | **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.5.0/HAMAYA-Scoot-0.5.0.zip) (20 MB) |
@@ -28,7 +28,7 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 
 Download the template for your ride, paint over the grey parts and save it as a PNG or JPG. Then press ADD YOUR DESIGN in the main menu, ADD A PICTURE, and pick it. Can't draw? MAKE ONE WITH AI in the same menu copies a request you can paste into any AI.
 
-[Snow Bike 450](templates/snow-bike-450.png) · [HAMAYA ZY250](templates/hamaya-zy250.png) · [NOR-RUS](templates/nor-rus.png) · [E-Snowboard](templates/e-snowboard.png) · [HAMAYA Four-Max](templates/hamaya-four-max.png) · [HAMAYA Hazer](templates/hamaya-hazer.png) · [HAMAYA Scoot](templates/hamaya-scoot.png)
+[Snow Bike 450](templates/snow-bike-450.png) · [HAMAYA ZY250](templates/hamaya-zy250.png) · [NOR-RUS](templates/nor-rus.png) · [E-Snowboard](templates/e-snowboard.png) · [HAMAYA Peak-Max](templates/hamaya-peak-max.png) · [HAMAYA Four-Max](templates/hamaya-four-max.png) · [HAMAYA Hazer](templates/hamaya-hazer.png) · [HAMAYA Scoot](templates/hamaya-scoot.png)
 
 **Updates:** when a newer version is out, the main menu shows UPDATE AVAILABLE. Press it, download the new one and let it replace the old file.
 
