@@ -6,13 +6,13 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 
 | Mod | What it is | Download |
 |---|---|---|
-| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.63.0/Snow-Bike-450-1.63.0.zip) (68 MB) |
-| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.22.0/HAMAYA-ZY250-0.22.0.zip) (37 MB) |
+| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.63.2/Snow-Bike-450-1.63.2.zip) (68 MB) |
+| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.22.2/HAMAYA-ZY250-0.22.2.zip) (37 MB) |
 | **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.6.1/NOR-RUS-0.6.1.zip) (20 MB) |
 | **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.21.0/E-Snowboard-0.21.0.zip) (17 MB) |
-| **HAMAYA Peak-Max** | A deep-snow mountain sled with a long track | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-peak-max-0.24.1/HAMAYA-Peak-Max-0.24.1.zip) (45 MB) |
-| **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.11.1/HAMAYA-Four-Max-0.11.1.zip) (21 MB) |
-| **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.1/HAMAYA-Hazer-0.4.1.zip) (17 MB) |
+| **HAMAYA Peak-Max** | A deep-snow mountain sled with a long track | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-peak-max-0.24.4/HAMAYA-Peak-Max-0.24.4.zip) (45 MB) |
+| **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.11.3/HAMAYA-Four-Max-0.11.3.zip) (21 MB) |
+| **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.3/HAMAYA-Hazer-0.4.3.zip) (17 MB) |
 | **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.5.1/HAMAYA-Scoot-0.5.1.zip) (20 MB) |
 | **Bigfoot and Yeti** | Turns your rider into Bigfoot or the Yeti, on any sled | [Download](https://github.com/DreadHeadHippy/mods/releases/download/bigfoot-and-yeti-0.6.1/Bigfoot-and-Yeti-0.6.1.zip) (38 MB) |
 | **Freestyle Tricks** | Superman, heel clicker, can-can and more in the air, on any sled. Riders who have it see each other's tricks online | [Download](https://github.com/DreadHeadHippy/mods/releases/download/freestyle-tricks-0.3.1/Freestyle-Tricks-0.3.1.zip) (28 KB) |
