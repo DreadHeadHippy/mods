@@ -15,7 +15,7 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 | **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.1/HAMAYA-Hazer-0.4.1.zip) (17 MB) |
 | **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.5.1/HAMAYA-Scoot-0.5.1.zip) (20 MB) |
 | **Bigfoot and Yeti** | Turns your rider into Bigfoot or the Yeti, on any sled | [Download](https://github.com/DreadHeadHippy/mods/releases/download/bigfoot-and-yeti-0.6.1/Bigfoot-and-Yeti-0.6.1.zip) (38 MB) |
-| **Freestyle Tricks** | Superman, heel clicker, can-can and more in the air, on any sled. Riders who have it see each other's tricks online | [Download](https://github.com/DreadHeadHippy/mods/releases/download/freestyle-tricks-0.3.0/Freestyle-Tricks-0.3.0.zip) (28 KB) |
+| **Freestyle Tricks** | Superman, heel clicker, can-can and more in the air, on any sled. Riders who have it see each other's tricks online | [Download](https://github.com/DreadHeadHippy/mods/releases/download/freestyle-tricks-0.3.1/Freestyle-Tricks-0.3.1.zip) (28 KB) |
 | **Animated Graphics** | Moving skins that follow your engine | [Download](https://github.com/DreadHeadHippy/mods/releases/download/animated-graphics-0.10.0/Animated-Graphics-0.10.0.zip) (81 MB) |
 
 ### How to install
