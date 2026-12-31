@@ -4,8 +4,13 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 
 ## Sledders
 
+**[Download all 12 mods in one ZIP (370 MB)](https://github.com/DreadHeadHippy/mods/releases/download/sledders-all-mods-1.0.0/Sledders-All-Mods-1.0.0.zip)**
+
+Includes the garage tab and all 11 individual mods below. Close the game and back up any custom graphics before merging the folders. Updates are manual.
+
 | Mod | What it is | Download |
 |---|---|---|
+| **Dread's Sleds** | One garage tab for my installed vehicles, including the retros. Requires at least one vehicle mod. | [Download](https://github.com/DreadHeadHippy/mods/releases/download/dreads-sleds-1.0.0/Dreads-Sleds-1.0.0.zip) (8 KB) |
 | **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.63.2/Snow-Bike-450-1.63.2.zip) (68 MB) |
 | **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.22.2/HAMAYA-ZY250-0.22.2.zip) (37 MB) |
 | **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.6.1/NOR-RUS-0.6.1.zip) (20 MB) |
@@ -22,7 +27,7 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 
 1. **Get MelonLoader (one time only).** Download the [installer](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.exe) from [its official page](https://github.com/LavaGang/MelonLoader), open it, pick Sledders and press Install. Start the game once, then close it.
 2. **Put the mod in the game.** Open the zip and drag the `.dll` into the game's `Mods` folder. To find it: in Steam, right-click Sledders, then Manage, then Browse local files.
-   For **Animated Graphics**, drag both folders from the zip into the game's main folder instead.
+   For **the full pack** or **Animated Graphics**, drag both folders (Mods and UserData) from the zip into the game's main folder instead.
 3. **Start the game.** Sleds, bikes and the board are in the garage. Bigfoot and Yeti is the CREATURE tab, at the end of Edit Rider. To put your own picture on a sled, bike or board, press ADD YOUR DESIGN in the main menu. Animated Graphics opens with F6. For Freestyle Tricks, hold A on your controller in the air: leave the left stick alone for a no-hander, or push it, left can-can, right no-footer, forward heel clicker, back Superman. Let go of A before you land.
 
 ### Make your own wrap
