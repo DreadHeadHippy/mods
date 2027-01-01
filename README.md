@@ -10,15 +10,15 @@ Every vehicle below includes **Dread's Sleds**. Install any one to get a single 
 
 | Mod | What it is | Download |
 |---|---|---|
-| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.63.3/Snow-Bike-450-1.63.3.zip) (68 MB) |
-| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.22.3/HAMAYA-ZY250-0.22.3.zip) (37 MB) |
-| **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.6.2/NOR-RUS-0.6.2.zip) (20 MB) |
-| **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.21.1/E-Snowboard-0.21.1.zip) (17 MB) |
-| **HAMAYA Peak-Max** | A deep-snow mountain sled with a long track | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-peak-max-0.24.5/HAMAYA-Peak-Max-0.24.5.zip) (45 MB) |
-| **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.11.4/HAMAYA-Four-Max-0.11.4.zip) (21 MB) |
-| **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.4/HAMAYA-Hazer-0.4.4.zip) (17 MB) |
-| **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.5.2/HAMAYA-Scoot-0.5.2.zip) (20 MB) |
-| **Bigfoot and Yeti** | Turns your rider into Bigfoot or the Yeti, on any sled | [Download](https://github.com/DreadHeadHippy/mods/releases/download/bigfoot-and-yeti-0.6.1/Bigfoot-and-Yeti-0.6.1.zip) (38 MB) |
+| **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.63.4/Snow-Bike-450-1.63.4.zip) (68.7 MB) |
+| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.22.4/HAMAYA-ZY250-0.22.4.zip) (37.1 MB) |
+| **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.6.3/NOR-RUS-0.6.3.zip) (19.6 MB) |
+| **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.21.2/E-Snowboard-0.21.2.zip) (16.6 MB) |
+| **HAMAYA Peak-Max** | A deep-snow mountain sled with a long track | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-peak-max-0.24.6/HAMAYA-Peak-Max-0.24.6.zip) (45.5 MB) |
+| **HAMAYA Four-Max** | An early nineties muscle sled with four two-stroke cylinders | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-four-max-0.11.5/HAMAYA-Four-Max-0.11.5.zip) (20.6 MB) |
+| **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.5/HAMAYA-Hazer-0.4.5.zip) (17.5 MB) |
+| **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.5.3/HAMAYA-Scoot-0.5.3.zip) (19.6 MB) |
+| **Bigfoot and Yeti** | Turns your rider into Bigfoot or the Yeti, on any sled | [Download](https://github.com/DreadHeadHippy/mods/releases/download/bigfoot-and-yeti-0.6.2/Bigfoot-and-Yeti-0.6.2.zip) (38 MB) |
 | **Freestyle Tricks** | Superman, heel clicker, can-can and more in the air, on any sled. Riders who have it see each other's tricks online | [Download](https://github.com/DreadHeadHippy/mods/releases/download/freestyle-tricks-0.3.1/Freestyle-Tricks-0.3.1.zip) (28 KB) |
 | **Animated Graphics** | Moving skins that follow your engine | [Download](https://github.com/DreadHeadHippy/mods/releases/download/animated-graphics-0.10.0/Animated-Graphics-0.10.0.zip) (81 MB) |
 
