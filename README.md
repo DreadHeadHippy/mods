@@ -19,7 +19,7 @@ Every vehicle below includes **Dread's Sleds**. Install any one to get a single 
 | **HAMAYA Hazer** | A 1984 trail sled whose headlight looks where you steer | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-hazer-0.4.5/HAMAYA-Hazer-0.4.5.zip) (17.5 MB) |
 | **HAMAYA Scoot** | The mini sled every kid in 1989 wanted | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-scoot-0.5.3/HAMAYA-Scoot-0.5.3.zip) (19.6 MB) |
 | **Bigfoot and Yeti** | Turns your rider into Bigfoot or the Yeti, on any sled | [Download](https://github.com/DreadHeadHippy/mods/releases/download/bigfoot-and-yeti-0.6.2/Bigfoot-and-Yeti-0.6.2.zip) (38 MB) |
-| **Freestyle Tricks** | Superman, heel clicker, can-can and more in the air, on any sled. Riders who have it see each other's tricks online | [Download](https://github.com/DreadHeadHippy/mods/releases/download/freestyle-tricks-0.3.1/Freestyle-Tricks-0.3.1.zip) (28 KB) |
+| **Freestyle Tricks** | 83 selectable air poses and mirrored variations on any sled, with controller and keyboard controls | [Download](https://github.com/DreadHeadHippy/mods/releases/download/freestyle-tricks-0.6.0/Freestyle-Tricks-0.6.0.zip) (68 KB) |
 | **Animated Graphics** | Moving skins that follow your engine | [Download](https://github.com/DreadHeadHippy/mods/releases/download/animated-graphics-0.10.0/Animated-Graphics-0.10.0.zip) (81 MB) |
 
 ### How to install
@@ -27,7 +27,7 @@ Every vehicle below includes **Dread's Sleds**. Install any one to get a single 
 1. **Get MelonLoader (one time only).** Download the [installer](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.exe) from [its official page](https://github.com/LavaGang/MelonLoader), open it, pick Sledders and press Install. Start the game once, then close it.
 2. **Put the mod in the game.** Open the zip and drag the `.dll` into the game's `Mods` folder. To find it: in Steam, right-click Sledders, then Manage, then Browse local files.
    For **the full pack** or **Animated Graphics**, drag both folders (Mods and UserData) from the zip into the game's main folder instead.
-3. **Start the game.** Sleds, bikes and the board are in the garage. Bigfoot and Yeti is the CREATURE tab, at the end of Edit Rider. To put your own picture on a sled, bike or board, press ADD YOUR DESIGN in the main menu. Animated Graphics opens with F6. For Freestyle Tricks, hold A on your controller in the air: leave the left stick alone for a no-hander, or push it, left can-can, right no-footer, forward heel clicker, back Superman. Let go of A before you land.
+3. **Start the game.** Sleds, bikes and the board are in the garage. Bigfoot and Yeti is the CREATURE tab, at the end of Edit Rider. To put your own picture on a sled, bike or board, press ADD YOUR DESIGN in the main menu. Animated Graphics opens with F6. For Freestyle Tricks, hold A or right mouse in the air and choose directions on either stick or both. WASD and arrow keys are the keyboard defaults. Hold right stick click or Left Shift before selecting a mirrored trick. Release before landing. The website has pictures and inputs for every variation.
 
 ### Make your own wrap
 
