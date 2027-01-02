@@ -11,7 +11,7 @@ Every vehicle below includes **Dread's Sleds**. Install any one to get a single 
 | Mod | What it is | Download |
 |---|---|---|
 | **Snow Bike 450** | A dirt bike on one ski and a long track, with graphics you can swap | [Download](https://github.com/DreadHeadHippy/mods/releases/download/snow-bike-450-1.63.4/Snow-Bike-450-1.63.4.zip) (68.7 MB) |
-| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.22.4/HAMAYA-ZY250-0.22.4.zip) (37.1 MB) |
+| **HAMAYA ZY250** | The two-stroke snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-zy250-0.29.0/HAMAYA-ZY250-0.29.0.zip) (40.1 MB) |
 | **NOR-RUS** | A light electric snow bike | [Download](https://github.com/DreadHeadHippy/mods/releases/download/nor-rus-0.6.3/NOR-RUS-0.6.3.zip) (19.6 MB) |
 | **E-Snowboard** | An electric snowboard with a paddle wheel through the tail | [Download](https://github.com/DreadHeadHippy/mods/releases/download/e-snowboard-0.21.2/E-Snowboard-0.21.2.zip) (16.6 MB) |
 | **HAMAYA Peak-Max** | A deep-snow mountain sled with a long track | [Download](https://github.com/DreadHeadHippy/mods/releases/download/hamaya-peak-max-0.24.6/HAMAYA-Peak-Max-0.24.6.zip) (45.5 MB) |
