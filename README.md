@@ -4,7 +4,7 @@ Free game mods. Pick one, download it, go play. Pictures and details: [dreadhead
 
 ## Sledders
 
-**[Download all 11 mods in one ZIP (370 MB)](https://github.com/DreadHeadHippy/mods/releases/download/sledders-all-mods-1.1.0/Sledders-All-Mods-1.1.0.zip)**
+**[Download all 11 mods in one ZIP (374 MB)](https://github.com/DreadHeadHippy/mods/releases/download/sledders-all-mods-1.2.0/Sledders-All-Mods-1.2.0.zip)**
 
 Every vehicle below includes **Dread's Sleds**. Install any one to get a single garage tab for my sleds, snow bikes and electric snowboard. If you have the old `DreadsSleds.dll`, you can remove it after updating. Close the game and back up any custom graphics before merging the folders. Updates are manual.
 
